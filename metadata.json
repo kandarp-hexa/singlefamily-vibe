@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Remix: VIBE End User App",
+  "description": "Premium real-estate demo app for D.R. Horton home buyers featuring interactive maps, floor plans, and 3D interiors.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
